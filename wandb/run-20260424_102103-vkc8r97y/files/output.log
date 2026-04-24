@@ -1,0 +1,36 @@
+  0%|                                                                                          | 0/75 [00:00<?, ?it/s]/Users/nath/Documents/Teaching/CirclesTraining/.venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py:775: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+/Users/nath/Documents/Teaching/CirclesTraining/.venv/lib/python3.10/site-packages/bitsandbytes/backends/default/ops.py:314: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+  torch._check_is_size(blocksize)
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+ 33%|███████████████████████████                                                      | 25/75 [00:28<00:55,  1.10s/it]/Users/nath/Documents/Teaching/CirclesTraining/.venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py:775: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+{'loss': '5.05', 'grad_norm': '0.5859', 'learning_rate': '2.5e-05', 'entropy': '4.352', 'num_tokens': '5119', 'mean_token_accuracy': '0.24', 'epoch': '0.2041'}
+{'loss': '5.048', 'grad_norm': '1.133', 'learning_rate': '4.997e-05', 'entropy': '4.346', 'num_tokens': '1.024e+04', 'mean_token_accuracy': '0.2451', 'epoch': '0.4082'}
+{'loss': '5.063', 'grad_norm': '0.8945', 'learning_rate': '4.902e-05', 'entropy': '4.459', 'num_tokens': '1.536e+04', 'mean_token_accuracy': '0.2301', 'epoch': '0.6122'}
+{'loss': '5.068', 'grad_norm': '0.7773', 'learning_rate': '4.675e-05', 'entropy': '4.509', 'num_tokens': '2.048e+04', 'mean_token_accuracy': '0.235', 'epoch': '0.8163'}
+{'loss': '4.997', 'grad_norm': '1.406', 'learning_rate': '4.329e-05', 'entropy': '4.491', 'num_tokens': '2.496e+04', 'mean_token_accuracy': '0.248', 'epoch': '1'}
+  super().__init__(loader)                                                                                            
+{'eval_loss': '4.832', 'eval_runtime': '0.7977', 'eval_samples_per_second': '25.07', 'eval_steps_per_second': '3.761', 'eval_entropy': '4.469', 'eval_num_tokens': '2.496e+04', 'eval_mean_token_accuracy': '0.2585', 'epoch': '1'}
+/Users/nath/Documents/Teaching/CirclesTraining/.venv/lib/python3.10/site-packages/bitsandbytes/backends/default/ops.py:314: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+  torch._check_is_size(blocksize)
+ 67%|██████████████████████████████████████████████████████                           | 50/75 [00:54<00:20,  1.20it/s]/Users/nath/Documents/Teaching/CirclesTraining/.venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py:775: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+{'loss': '4.852', 'grad_norm': '1.141', 'learning_rate': '3.883e-05', 'entropy': '4.537', 'num_tokens': '3.008e+04', 'mean_token_accuracy': '0.248', 'epoch': '1.204'}
+{'loss': '4.841', 'grad_norm': '1.141', 'learning_rate': '3.361e-05', 'entropy': '4.552', 'num_tokens': '3.52e+04', 'mean_token_accuracy': '0.2429', 'epoch': '1.408'}
+{'loss': '4.794', 'grad_norm': '0.7305', 'learning_rate': '2.792e-05', 'entropy': '4.603', 'num_tokens': '4.032e+04', 'mean_token_accuracy': '0.2337', 'epoch': '1.612'}
+{'loss': '4.73', 'grad_norm': '0.8125', 'learning_rate': '2.208e-05', 'entropy': '4.547', 'num_tokens': '4.544e+04', 'mean_token_accuracy': '0.2453', 'epoch': '1.816'}
+{'loss': '4.784', 'grad_norm': '1.219', 'learning_rate': '1.639e-05', 'entropy': '4.63', 'num_tokens': '4.992e+04', 'mean_token_accuracy': '0.2266', 'epoch': '2'}
+  super().__init__(loader)                                                                                            
+{'eval_loss': '4.545', 'eval_runtime': '0.7815', 'eval_samples_per_second': '25.59', 'eval_steps_per_second': '3.839', 'eval_entropy': '4.604', 'eval_num_tokens': '4.992e+04', 'eval_mean_token_accuracy': '0.2621', 'epoch': '2'}
+/Users/nath/Documents/Teaching/CirclesTraining/.venv/lib/python3.10/site-packages/bitsandbytes/backends/default/ops.py:314: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+  torch._check_is_size(blocksize)
+100%|█████████████████████████████████████████████████████████████████████████████████| 75/75 [01:22<00:00,  1.11s/it]
+{'loss': '4.77', 'grad_norm': '0.6172', 'learning_rate': '1.117e-05', 'entropy': '4.714', 'num_tokens': '5.504e+04', 'mean_token_accuracy': '0.2364', 'epoch': '2.204'}
+{'loss': '4.645', 'grad_norm': '0.7383', 'learning_rate': '6.712e-06', 'entropy': '4.582', 'num_tokens': '6.016e+04', 'mean_token_accuracy': '0.2563', 'epoch': '2.408'}
+{'loss': '4.575', 'grad_norm': '0.7969', 'learning_rate': '3.252e-06', 'entropy': '4.519', 'num_tokens': '6.528e+04', 'mean_token_accuracy': '0.2496', 'epoch': '2.612'}
+{'loss': '4.747', 'grad_norm': '0.582', 'learning_rate': '9.829e-07', 'entropy': '4.673', 'num_tokens': '7.04e+04', 'mean_token_accuracy': '0.2337', 'epoch': '2.816'}
+{'loss': '4.69', 'grad_norm': '0.8008', 'learning_rate': '2.748e-08', 'entropy': '4.707', 'num_tokens': '7.488e+04', 'mean_token_accuracy': '0.2391', 'epoch': '3'}
+                                                                                                                      
+{'eval_loss': '4.509', 'eval_runtime': '0.784', 'eval_samples_per_second': '25.51', 'eval_steps_per_second': '3.827', 'eval_entropy': '4.635', 'eval_num_tokens': '7.488e+04', 'eval_mean_token_accuracy': '0.2605', 'epoch': '3'}
+{'train_runtime': '85.27', 'train_samples_per_second': '6.861', 'train_steps_per_second': '0.88', 'train_loss': '4.844', 'epoch': '3'}
+
+Done. Model saved to './final_model_v5'

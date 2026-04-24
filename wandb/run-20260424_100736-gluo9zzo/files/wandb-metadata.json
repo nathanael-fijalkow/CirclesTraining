@@ -1,0 +1,34 @@
+{
+  "os":  "macOS-26.3.1-arm64-arm-64bit",
+  "python":  "CPython 3.10.19",
+  "startedAt":  "2026-04-24T08:07:36.615408Z",
+  "program":  "/Users/nath/Documents/Teaching/CirclesTraining/v5_ultimate.py",
+  "codePath":  "v5_ultimate.py",
+  "codePathLocal":  "v5_ultimate.py",
+  "email":  "nathanael.fijalkow@gmail.com",
+  "root":  "/Users/nath/Documents/Teaching/CirclesTraining",
+  "host":  "MacBook-Pro-de-Nathanael-Fijalkow.local",
+  "executable":  "/Users/nath/Documents/Teaching/CirclesTraining/.venv/bin/python",
+  "cpu_count":  10,
+  "cpu_count_logical":  10,
+  "disk":  {
+    "/":  {
+      "total":  "994662584320",
+      "used":  "260850188288"
+    }
+  },
+  "memory":  {
+    "total":  "17179869184"
+  },
+  "apple":  {
+    "name":  "Apple M4",
+    "ecpuCores":  6,
+    "pcpuCores":  4,
+    "gpuCores":  10,
+    "memoryGb":  16,
+    "swapTotalBytes":  "7516192768",
+    "ramTotalBytes":  "17179869184",
+    "macModel":  "Mac16,1"
+  },
+  "writerId":  "flnl69p8r0i62065b9dx1fnu7pb7ccor"
+}

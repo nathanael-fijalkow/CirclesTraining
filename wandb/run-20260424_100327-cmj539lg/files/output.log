@@ -1,0 +1,30 @@
+  0%|                                                                                          | 0/75 [00:00<?, ?it/s]/Users/nath/Documents/Teaching/CirclesTraining/.venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py:775: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+Writing model shards: 100%|█████████████████████████████████████████████████████████████| 1/1 [00:00<00:00,  6.02it/s]
+{'loss': '4.917', 'grad_norm': '13.44', 'learning_rate': '2.5e-05', 'entropy': '4.291', 'num_tokens': '5119', 'mean_token_accuracy': '0.2475', 'epoch': '0.2041'}
+{'loss': '4.705', 'grad_norm': '11.44', 'learning_rate': '4.997e-05', 'entropy': '4.342', 'num_tokens': '1.024e+04', 'mean_token_accuracy': '0.2604', 'epoch': '0.4082'}
+{'loss': '4.587', 'grad_norm': '12.12', 'learning_rate': '4.902e-05', 'entropy': '4.577', 'num_tokens': '1.536e+04', 'mean_token_accuracy': '0.2472', 'epoch': '0.6122'}
+{'loss': '4.458', 'grad_norm': '10.62', 'learning_rate': '4.675e-05', 'entropy': '4.583', 'num_tokens': '2.048e+04', 'mean_token_accuracy': '0.2606', 'epoch': '0.8163'}
+{'loss': '4.388', 'grad_norm': '13.31', 'learning_rate': '4.329e-05', 'entropy': '4.443', 'num_tokens': '2.496e+04', 'mean_token_accuracy': '0.2655', 'epoch': '1'}
+/Users/nath/Documents/Teaching/CirclesTraining/.venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py:775: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+Writing model shards: 100%|█████████████████████████████████████████████████████████████| 1/1 [00:00<00:00,  7.36it/s]
+{'loss': '4.257', 'grad_norm': '9.25', 'learning_rate': '3.883e-05', 'entropy': '4.343', 'num_tokens': '3.008e+04', 'mean_token_accuracy': '0.2803', 'epoch': '1.204'}
+{'loss': '4.3', 'grad_norm': '8.375', 'learning_rate': '3.361e-05', 'entropy': '4.277', 'num_tokens': '3.52e+04', 'mean_token_accuracy': '0.2801', 'epoch': '1.408'}
+{'loss': '4.289', 'grad_norm': '8.938', 'learning_rate': '2.792e-05', 'entropy': '4.263', 'num_tokens': '4.032e+04', 'mean_token_accuracy': '0.2719', 'epoch': '1.612'}
+{'loss': '4.212', 'grad_norm': '7.844', 'learning_rate': '2.208e-05', 'entropy': '4.196', 'num_tokens': '4.544e+04', 'mean_token_accuracy': '0.2882', 'epoch': '1.816'}
+{'loss': '4.299', 'grad_norm': '10.69', 'learning_rate': '1.639e-05', 'entropy': '4.181', 'num_tokens': '4.992e+04', 'mean_token_accuracy': '0.2691', 'epoch': '2'}
+/Users/nath/Documents/Teaching/CirclesTraining/.venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py:775: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+Writing model shards: 100%|█████████████████████████████████████████████████████████████| 1/1 [00:00<00:00,  7.46it/s]
+{'loss': '4.308', 'grad_norm': '8.875', 'learning_rate': '1.117e-05', 'entropy': '4.28', 'num_tokens': '5.504e+04', 'mean_token_accuracy': '0.274', 'epoch': '2.204'}
+{'loss': '4.136', 'grad_norm': '8.938', 'learning_rate': '6.712e-06', 'entropy': '4.167', 'num_tokens': '6.016e+04', 'mean_token_accuracy': '0.3026', 'epoch': '2.408'}
+{'loss': '4.137', 'grad_norm': '8.875', 'learning_rate': '3.252e-06', 'entropy': '4.109', 'num_tokens': '6.528e+04', 'mean_token_accuracy': '0.285', 'epoch': '2.612'}
+{'loss': '4.294', 'grad_norm': '9.938', 'learning_rate': '9.829e-07', 'entropy': '4.284', 'num_tokens': '7.04e+04', 'mean_token_accuracy': '0.2792', 'epoch': '2.816'}
+{'loss': '4.254', 'grad_norm': '12.69', 'learning_rate': '2.748e-08', 'entropy': '4.227', 'num_tokens': '7.488e+04', 'mean_token_accuracy': '0.2749', 'epoch': '3'}
+100%|█████████████████████████████████████████████████████████████████████████████████| 75/75 [00:40<00:00,  1.87it/s]
+{'train_runtime': '42.54', 'train_samples_per_second': '13.75', 'train_steps_per_second': '1.763', 'train_loss': '4.369', 'epoch': '3'}
+Writing model shards: 100%|█████████████████████████████████████████████████████████████| 1/1 [00:00<00:00,  8.00it/s]
+
+Done. Model saved to './final_model_v5'

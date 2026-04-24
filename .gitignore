@@ -1,0 +1,12 @@
+# Model checkpoints
+*.pt
+checkpoint_*/
+final_model_*/
+
+# Downloaded data
+tiny_shakespeare.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/

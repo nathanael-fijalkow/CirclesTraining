@@ -1,0 +1,494 @@
+_name_or_path:
+    value: gpt2
+_wandb:
+    value:
+        cli_version: 0.26.1
+        e:
+            8qq8khce4uv38hm610lc85057sr2gz1a:
+                apple:
+                    ecpuCores: 6
+                    gpuCores: 10
+                    macModel: Mac16,1
+                    memoryGb: 16
+                    name: Apple M4
+                    pcpuCores: 4
+                    ramTotalBytes: "17179869184"
+                    swapTotalBytes: "7516192768"
+                codePath: v5_ultimate.py
+                codePathLocal: v5_ultimate.py
+                cpu_count: 10
+                cpu_count_logical: 10
+                disk:
+                    /:
+                        total: "994662584320"
+                        used: "260973846528"
+                email: nathanael.fijalkow@gmail.com
+                executable: /Users/nath/Documents/Teaching/CirclesTraining/.venv/bin/python
+                host: MacBook-Pro-de-Nathanael-Fijalkow.local
+                memory:
+                    total: "17179869184"
+                os: macOS-26.3.1-arm64-arm-64bit
+                program: /Users/nath/Documents/Teaching/CirclesTraining/v5_ultimate.py
+                python: CPython 3.10.19
+                root: /Users/nath/Documents/Teaching/CirclesTraining
+                startedAt: "2026-04-24T08:21:03.063598Z"
+                writerId: 8qq8khce4uv38hm610lc85057sr2gz1a
+        m:
+            - "1": train/global_step
+              "6":
+                - 3
+              "7": []
+            - "2": '*'
+              "5": 1
+              "6":
+                - 1
+              "7": []
+        python_version: 3.10.19
+        t:
+            "1":
+                - 1
+                - 11
+                - 49
+                - 51
+                - 71
+                - 84
+                - 98
+            "2":
+                - 1
+                - 11
+                - 49
+                - 51
+                - 71
+                - 84
+                - 98
+            "3":
+                - 7
+                - 19
+                - 62
+                - 66
+            "4": 3.10.19
+            "5": 0.26.1
+            "6": 5.6.2
+            "9":
+                "1": transformers_trainer
+            "12": 0.26.1
+            "13": darwin-arm64
+accelerator_config:
+    value:
+        dispatch_batches: null
+        even_batches: true
+        gradient_accumulation_kwargs: null
+        non_blocking: false
+        split_batches: false
+        use_seedable_sampler: true
+activation_function:
+    value: gelu_new
+activation_offloading:
+    value: false
+adam_beta1:
+    value: 0.9
+adam_beta2:
+    value: 0.999
+adam_epsilon:
+    value: 1e-08
+add_cross_attention:
+    value: false
+architectures:
+    value:
+        - GPT2LMHeadModel
+assistant_only_loss:
+    value: false
+attn_pdrop:
+    value: 0.1
+auto_find_batch_size:
+    value: false
+average_tokens_across_devices:
+    value: true
+batch_eval_metrics:
+    value: false
+bf16:
+    value: false
+bf16_full_eval:
+    value: false
+bos_token_id:
+    value: 50256
+chat_template_path:
+    value: null
+chunk_size_feed_forward:
+    value: 0
+completion_only_loss:
+    value: null
+data_seed:
+    value: null
+dataloader_drop_last:
+    value: false
+dataloader_num_workers:
+    value: 0
+dataloader_persistent_workers:
+    value: false
+dataloader_pin_memory:
+    value: true
+dataloader_prefetch_factor:
+    value: null
+dataset_kwargs:
+    value: null
+dataset_num_proc:
+    value: null
+dataset_text_field:
+    value: text
+ddp_backend:
+    value: null
+ddp_broadcast_buffers:
+    value: null
+ddp_bucket_cap_mb:
+    value: null
+ddp_find_unused_parameters:
+    value: null
+ddp_static_graph:
+    value: null
+ddp_timeout:
+    value: 1800
+debug:
+    value: []
+deepspeed:
+    value: null
+disable_tqdm:
+    value: false
+do_eval:
+    value: true
+do_predict:
+    value: false
+do_train:
+    value: false
+dtype:
+    value: bfloat16
+embd_pdrop:
+    value: 0.1
+enable_jit_checkpoint:
+    value: false
+eos_token:
+    value: <EOS_TOKEN>
+eos_token_id:
+    value: 50256
+eval_accumulation_steps:
+    value: null
+eval_delay:
+    value: 0
+eval_do_concat_batches:
+    value: true
+eval_on_start:
+    value: false
+eval_packing:
+    value: null
+eval_steps:
+    value: null
+eval_strategy:
+    value: epoch
+eval_use_gather_object:
+    value: false
+fp16:
+    value: false
+fp16_full_eval:
+    value: false
+fsdp:
+    value: []
+fsdp_config:
+    value:
+        min_num_params: 0
+        xla: false
+        xla_fsdp_grad_ckpt: false
+        xla_fsdp_v2: false
+full_determinism:
+    value: false
+gradient_accumulation_steps:
+    value: 4
+gradient_checkpointing:
+    value: false
+gradient_checkpointing_kwargs:
+    value: null
+greater_is_better:
+    value: false
+hub_always_push:
+    value: false
+hub_model_id:
+    value: null
+hub_private_repo:
+    value: null
+hub_revision:
+    value: null
+hub_strategy:
+    value: every_save
+hub_token:
+    value: <HUB_TOKEN>
+id2label:
+    value:
+        "0": LABEL_0
+        "1": LABEL_1
+ignore_data_skip:
+    value: false
+include_for_metrics:
+    value: []
+include_num_input_tokens_seen:
+    value: "no"
+initializer_range:
+    value: 0.02
+is_encoder_decoder:
+    value: false
+label_names:
+    value: null
+label_smoothing_factor:
+    value: 0
+label2id:
+    value:
+        LABEL_0: 0
+        LABEL_1: 1
+layer_norm_epsilon:
+    value: 1e-05
+learning_rate:
+    value: 5e-05
+length_column_name:
+    value: length
+liger_kernel_config:
+    value: null
+load_best_model_at_end:
+    value: true
+local_rank:
+    value: -1
+log_level:
+    value: passive
+log_level_replica:
+    value: warning
+log_on_each_node:
+    value: true
+logging_dir:
+    value: null
+logging_first_step:
+    value: false
+logging_nan_inf_filter:
+    value: true
+logging_steps:
+    value: 5
+logging_strategy:
+    value: steps
+loss_type:
+    value: nll
+lr_scheduler_kwargs:
+    value: null
+lr_scheduler_type:
+    value: cosine
+max_grad_norm:
+    value: 1
+max_length:
+    value: 128
+max_steps:
+    value: -1
+metric_for_best_model:
+    value: eval_loss
+model/num_parameters:
+    value: 125619456
+model_init_kwargs:
+    value: null
+model_type:
+    value: gpt2
+n_ctx:
+    value: 1024
+n_embd:
+    value: 768
+n_head:
+    value: 12
+n_inner:
+    value: null
+n_layer:
+    value: 12
+n_positions:
+    value: 1024
+neftune_noise_alpha:
+    value: null
+num_train_epochs:
+    value: 3
+optim:
+    value: adamw_torch_fused
+optim_args:
+    value: null
+optim_target_modules:
+    value: null
+output_attentions:
+    value: false
+output_dir:
+    value: ./checkpoint_v5
+output_hidden_states:
+    value: false
+packing:
+    value: false
+packing_strategy:
+    value: bfd
+pad_to_multiple_of:
+    value: null
+pad_token:
+    value: <PAD_TOKEN>
+pad_token_id:
+    value: 50256
+padding_free:
+    value: false
+parallelism_config:
+    value: null
+peft_config:
+    value:
+        default:
+            alora_invocation_tokens: null
+            arrow_config: null
+            auto_mapping: null
+            base_model_name_or_path: gpt2
+            bias: none
+            corda_config: null
+            ensure_weight_tying: false
+            eva_config: null
+            exclude_modules: null
+            fan_in_fan_out: false
+            inference_mode: false
+            init_lora_weights: true
+            layer_replication: null
+            layers_pattern: null
+            layers_to_transform: null
+            lora_alpha: 16
+            lora_bias: false
+            lora_dropout: 0.05
+            lora_ga_config: null
+            megatron_config: null
+            megatron_core: megatron.core
+            modules_to_save: null
+            peft_type: LORA
+            peft_version: 0.19.1
+            qalora_group_size: 16
+            r: 8
+            revision: null
+            runtime_config:
+                ephemeral_gpu_offload: false
+            target_modules:
+                - c_fc
+                - c_proj
+                - c_attn
+            target_parameters: null
+            task_type: CAUSAL_LM
+            trainable_token_indices: null
+            use_bdlora: null
+            use_dora: false
+            use_qalora: false
+            use_rslora: false
+per_device_eval_batch_size:
+    value: 8
+per_device_train_batch_size:
+    value: 2
+prediction_loss_only:
+    value: false
+problem_type:
+    value: null
+project:
+    value: huggingface
+push_to_hub:
+    value: false
+quantization_config:
+    value:
+        _load_in_4bit: true
+        _load_in_8bit: false
+        bnb_4bit_compute_dtype: bfloat16
+        bnb_4bit_quant_storage: uint8
+        bnb_4bit_quant_type: nf4
+        bnb_4bit_use_double_quant: false
+        llm_int8_enable_fp32_cpu_offload: false
+        llm_int8_has_fp16_weight: false
+        llm_int8_skip_modules: null
+        llm_int8_threshold: 6
+        load_in_4bit: true
+        load_in_8bit: false
+        quant_method: BITS_AND_BYTES
+remove_unused_columns:
+    value: true
+reorder_and_upcast_attn:
+    value: false
+report_to:
+    value:
+        - wandb
+resid_pdrop:
+    value: 0.1
+restore_callback_states_from_checkpoint:
+    value: false
+resume_from_checkpoint:
+    value: null
+return_dict:
+    value: true
+run_name:
+    value: null
+save_on_each_node:
+    value: false
+save_only_model:
+    value: false
+save_steps:
+    value: 500
+save_strategy:
+    value: epoch
+save_total_limit:
+    value: null
+scale_attn_by_inverse_layer_idx:
+    value: false
+scale_attn_weights:
+    value: true
+seed:
+    value: 42
+shuffle_dataset:
+    value: false
+skip_memory_metrics:
+    value: true
+summary_activation:
+    value: null
+summary_first_dropout:
+    value: 0.1
+summary_proj_to_labels:
+    value: true
+summary_type:
+    value: cls_index
+summary_use_proj:
+    value: true
+task_specific_params:
+    value:
+        text-generation:
+            do_sample: true
+            max_length: 50
+tf32:
+    value: null
+tie_word_embeddings:
+    value: true
+torch_compile:
+    value: false
+torch_compile_backend:
+    value: null
+torch_compile_mode:
+    value: null
+torch_empty_cache_steps:
+    value: null
+trackio_bucket_id:
+    value: null
+trackio_space_id:
+    value: null
+trackio_static_space_id:
+    value: null
+train_sampling_strategy:
+    value: random
+transformers_version:
+    value: 5.6.2
+truncation_mode:
+    value: keep_start
+use_cache:
+    value: false
+use_cpu:
+    value: false
+use_liger_kernel:
+    value: false
+vocab_size:
+    value: 50257
+warmup_ratio:
+    value: null
+warmup_steps:
+    value: 0.1
+weight_decay:
+    value: 0

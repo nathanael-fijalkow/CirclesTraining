@@ -1,0 +1,15 @@
+# Core — required by v1 through v4
+torch
+transformers
+
+# v4 — progress bar
+tqdm
+
+# v5 — professional stack
+datasets
+trl
+peft
+
+# Optional — experiment tracking and quantisation
+# wandb
+# bitsandbytes
