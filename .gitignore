@@ -10,3 +10,6 @@ tiny_shakespeare.txt
 __pycache__/
 *.pyc
 .venv/
+
+# Experiment logs
+wandb/
